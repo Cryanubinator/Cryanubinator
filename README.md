@@ -1,30 +1,54 @@
 # Hi, I'm Cryanubinator 👋
 
-Developer from Germany. I'm into game engines, security and figuring out how things work under the hood.
+Security specialist and developer from Germany. I take things apart to see how they work, and build game stuff when I'm not breaking things.
 
-## About me
+## 🔒 Security
 
-- 🎮 **Engines:** I've worked with CryEngine 3 and 5, including the engine source, and I'm currently making my own game in Unreal Engine
-- 🔒 **Security and networking:** I've set up networks and hold several OpSec certificates
-- 🔍 **Reverse engineering:** still learning, and enjoying it
-- 🎯 **Away from the keyboard:** I'm a sport shooter
+Lots of hands-on experience in cybersecurity and digital forensics, and I work with Kali Linux a lot in my day job.
 
-## What I've worked on
+- **Network analysis:** scanning and mapping with Nmap, digging through traffic in Wireshark
+- **Digital forensics:** working out what happened on a system, and how
+- **Offensive security:** web application testing, reverse engineering and exploit development
+- **Networking:** planning and setting up networks
+- **Automation:** scripts for the jobs nobody wants to do twice
 
-- **Right now:** my own game in Unreal Engine
-- **At work:** various automation scripts
-- **In my own time:** a coaching tool for CS:GO and Valorant, plus small programs for my own use
+### 🏅 Certifications
 
-## Looking for
+- **OSEE** – OffSec Exploitation Expert
+- **OSCE³** – OffSec Certified Expert 3 (OSEP, OSWE, OSED)
 
-Engine projects to contribute to, ideally in C++. I'm happy to start with editor or rendering bugs and work my way deeper from there.
+*Yes, really.*
 
-## Tech
+## 🎮 Game development
+
+- Making my own game in Unreal Engine
+- Experience with CryEngine 3 and 5, including the engine source
+- Built a coaching tool for CS:GO and Valorant
+
+**Looking for:** engine projects to contribute to, ideally in C++.
+
+## 🧰 Toolbox
+
+**Languages**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
+**Security**
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
+![WinDbg](https://img.shields.io/badge/WinDbg-0078D4?style=flat-square)
+
+**Engines**
+
 ![CryEngine](https://img.shields.io/badge/CryEngine-000000?style=flat-square&logo=cryengine&logoColor=white)
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+
+🎯 Away from the keyboard: sport shooter
