@@ -53,6 +53,13 @@ Lots of hands-on experience in cybersecurity and digital forensics, and I work w
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
 ![WinDbg](https://img.shields.io/badge/WinDbg-0078D4?style=flat-square)
 
+**Machine learning & AI**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
 **Engines**
 
 ![CryEngine](https://img.shields.io/badge/CryEngine-000000?style=flat-square&logo=cryengine&logoColor=white)
