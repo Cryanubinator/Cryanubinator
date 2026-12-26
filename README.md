@@ -65,4 +65,7 @@ Lots of hands-on experience in cybersecurity and digital forensics, and I work w
 ![CryEngine](https://img.shields.io/badge/CryEngine-000000?style=flat-square&logo=cryengine&logoColor=white)
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
 
-🎯 Away from the keyboard: sport shooter
+## 🥃 Away from the keyboard
+
+- **Sport shooting:** precision and patience, on the range
+- **Whisky:** Scotch, Irish, bourbon, Japanese, peated or not. I love them all.
