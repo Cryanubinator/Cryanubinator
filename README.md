@@ -12,7 +12,7 @@ Lots of hands-on experience in cybersecurity and digital forensics, and I work w
 - **Networking:** planning and setting up networks
 - **Automation:** scripts for the jobs nobody wants to do twice
 
-### 🏅 Certifications
+## 🏅 Certifications
 
 - **OSEE** – OffSec Exploitation Expert
 - **OSCE³** – OffSec Certified Expert 3 (OSEP, OSWE, OSED)
@@ -26,6 +26,13 @@ Lots of hands-on experience in cybersecurity and digital forensics, and I work w
 - Built a coaching tool for CS:GO and Valorant
 
 **Looking for:** engine projects to contribute to, ideally in C++.
+
+## 🤖 Machine learning & AI
+
+- **Model training:** training and fine-tuning models in Python with PyTorch
+- **AI for security:** using machine learning to spot anomalies in logs and network traffic
+- **AI security:** testing LLM applications for prompt injection and other weak spots
+- **Local LLMs:** running and experimenting with open models on my own hardware
 
 ## 🧰 Toolbox
 
